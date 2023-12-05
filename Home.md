@@ -25,11 +25,10 @@ Build
 
 - Kotlin DSL
 
-## 🧑‍💻 Database
+## 🔗 References
+- 🔎 [Network - Foodie Nottie!](https://github.com/OckJuWon0831/foodie-nottie/wiki/%F0%9F%9B%9C-Network-%E2%80%90-Foodie-Nottie!)
 
-## 🛜 Network
-> (RESTful API calls)
+- 🔎 [Database - Foodie Nottie!](https://github.com/OckJuWon0831/foodie-nottie/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB-Database-%E2%80%90-Foodie-Nottie!)
 
-## 🚀 JVM and Kotlin
-> Asynchronously dealing with the threads
+- 🔎 [Software Engineering - Foodie Nottie! About JVM & Kotlin perspective](https://github.com/OckJuWon0831/foodie-nottie/wiki/%F0%9F%9A%80-JVM-and-Kotlin/_edit)
 
