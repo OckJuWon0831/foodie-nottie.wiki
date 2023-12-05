@@ -20,9 +20,11 @@ Room
 - Build
 Kotlin DSL
 
-## Development - Database
+## 🧑‍💻 Database
 
-## Development - Network(RESTful API calls)
+## 🛜 Network
+> (RESTful API calls)
 
-## Development - JVM and Kotlin: Asynchronously dealing with the threads
+## 🚀 JVM and Kotlin
+> Asynchronously dealing with the threads
 
