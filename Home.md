@@ -5,25 +5,15 @@ Android application built with Kotlin. Based on the coordinates of the location 
 
 
 ## 📚 Stack
-Language
+Language: Kotlin
 
-- Kotlin
+Web Library: Retrofit2
 
-Web Library
+DB: SQLite
 
-- Retrofit2
+DB Library: Room
 
-DB
-
-- SQLite
-
-DB Library
-
-- Room
-
-Build
-
-- Kotlin DSL
+Build: Kotlin DSL
 
 ## 🔗 References
 - 🔎 [Network - Foodie Nottie!](https://github.com/OckJuWon0831/foodie-nottie/wiki/%F0%9F%9B%9C-Network-%E2%80%90-Foodie-Nottie!)
