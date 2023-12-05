@@ -5,20 +5,25 @@ Android application built with Kotlin. Based on the coordinates of the location 
 
 
 ## 📚 Stack
-- Language
-Kotlin
+Language
 
-- Web Library
-Retrofit2
+- Kotlin
 
-- DB
-SQLite
+Web Library
 
-- DB Library
-Room
+- Retrofit2
 
-- Build
-Kotlin DSL
+DB
+
+- SQLite
+
+DB Library
+
+- Room
+
+Build
+
+- Kotlin DSL
 
 ## 🧑‍💻 Database
 
